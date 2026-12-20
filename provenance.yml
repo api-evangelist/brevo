@@ -335,6 +335,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/brevo-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -393,17 +396,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-account-get-account-activity-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-account-get-account-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-aggregated-email-report-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-aggregated-sms-report-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-aggregatedemailreport-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -411,38 +414,38 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-automated-message-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-automatedmessageresponse-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-balance-create-balance-order-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-balance-create-subscription-balances-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-balance-definition-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-balance-get-transaction-history-api-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-balance-limit-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-batch-accepted-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-cart-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-categories-batch-post-request-body-content-application-json-schema-categories-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-category-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-category-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -450,23 +453,23 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-companies-get-all-companies-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-companies-import-post-request-body-content-multipart-form-data-schema-mapping-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-company-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-configuration-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-consent-group-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-consent-groups-list-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-contact-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -483,71 +486,71 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   ? json-schema/brevo-contacts-attributes-attribute-category-attribute-name-post-request-body-content-application-json-schema-type-schema.json
-  : method: unknown
-    evidence: no authorship recorded
+  : method: derived
+    evidence: declared in the artifact
   json-schema/brevo-contacts-export-post-request-body-content-application-json-schema-custom-contact-filter-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-contacts-get-contact-info-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-contacts-get-contact-stats-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-contacts-get-list-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-conversations-message-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-conversations-set-visitor-group-assignment-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-conversations-sets-agents-status-to-online-for23-minutes-response-201-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-corporate-sub-account-id-plan-put-request-body-content-application-json-schema-credits-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-corporate-sub-account-sso-token-post-request-body-content-application-json-schema-target-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-corporate-sub-accounts-plan-put-request-body-content-application-json-schema-credits-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-coupons-create-coupon-collection-response-201-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-coupons-update-coupon-collection-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-create-automated-message-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-create-consent-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-create-smtp-template-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-create-template-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-create-update-category-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-create-update-order-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-create-update-product-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-create-whats-app-campaign-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-create-whats-app-template-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-createautomatedmessage-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -594,80 +597,80 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-crm-attributes-companies-get-responses-content-application-json-schema-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-crm-attributes-deals-get-responses-content-application-json-schema-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-crm-attributes-post-request-body-content-application-json-schema-attribute-type-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-crm-attributes-post-request-body-content-application-json-schema-object-type-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-crm-deals-id-patch-request-body-content-application-json-schema-attributes-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-crm-deals-import-post-request-body-content-multipart-form-data-schema-mapping-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-crm-deals-post-request-body-content-application-json-schema-attributes-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-crm-tasktypes-get-responses-content-application-json-schema-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-custom-objects-batch-delete-object-records-response-202-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-custom-objects-getrecords-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-custom-objects-upsertrecords-response-202-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-deal-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-domains-authenticate-domain-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-domains-create-domain-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-domains-delete-domain-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-domains-get-domain-configuration-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-domains-get-domains-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   ? json-schema/brevo-ecommerce-get-detailed-attribution-metrics-for-asingle-brevo-campaign-or-workflow-response-200-schema.json
-  : method: unknown
-    evidence: no authorship recorded
+  : method: derived
+    evidence: declared in the artifact
   json-schema/brevo-email-campaigns-campaign-id-put-request-body-content-application-json-schema-recipients-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-email-campaigns-campaign-id-put-request-body-content-application-json-schema-sender-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-email-campaigns-get-ab-test-campaign-result-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-email-campaigns-get-email-campaign-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-email-campaigns-post-request-body-content-application-json-schema-recipients-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-email-campaigns-post-request-body-content-application-json-schema-sender-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-email-event-report-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-email-event-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -684,128 +687,128 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-events-batch-post-request-body-content-application-json-schema-events-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-events-post-request-body-content-application-json-schema-event-properties-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-events-post-request-body-content-application-json-schema-identifiers-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-events-post-request-body-content-application-json-schema-object-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-external-feeds-create-external-feed-response-201-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-external-feeds-get-all-external-feeds-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-external-feeds-get-external-feed-by-uuid-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-feeds-post-request-body-content-application-json-schema-auth-type-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-feeds-post-request-body-content-application-json-schema-headers-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-feeds-uuid-put-request-body-content-application-json-schema-headers-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-file-data-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-files-download-afile-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-folderlist-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-get-category-details-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-get-coupon-collection-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-get-events-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-get-folder-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-get-product-details-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-get-smtp-template-overview-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-get-webhook-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-importcontacts-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-inbound-parsing-get-inbound-email-events-by-uuid-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-inbound-parsing-get-inbound-email-events-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-inviteuser-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   ? json-schema/brevo-loyalty-offer-programs-pid-rewards-redeem-post-request-body-content-application-json-schema-order-schema.json
-  : method: unknown
-    evidence: no authorship recorded
+  : method: derived
+    evidence: declared in the artifact
   json-schema/brevo-loyalty-program-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   ? json-schema/brevo-loyalty-tier-programs-pid-tier-groups-gid-put-request-body-content-application-json-schema-downgrade-strategy-schema.json
-  : method: unknown
-    evidence: no authorship recorded
+  : method: derived
+    evidence: declared in the artifact
   ? json-schema/brevo-loyalty-tier-programs-pid-tier-groups-post-request-body-content-application-json-schema-downgrade-schedule-schema.json
-  : method: unknown
-    evidence: no authorship recorded
+  : method: derived
+    evidence: declared in the artifact
   ? json-schema/brevo-loyalty-tier-programs-pid-tier-groups-post-request-body-content-application-json-schema-upgrade-schedule-schema.json
-  : method: unknown
-    evidence: no authorship recorded
+  : method: derived
+    evidence: declared in the artifact
   json-schema/brevo-master-account-get-corporate-user-permission-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-master-account-get-sub-account-details-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-master-account-get-the-details-of-requested-master-account-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-message-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-messageresponse-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-note-data-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-note-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-notes-create-anote-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-notification-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   ? json-schema/brevo-objects-object-type-batch-delete-post-request-body-content-application-json-schema-identifiers-schema.json
-  : method: unknown
-    evidence: no authorship recorded
+  : method: derived
+    evidence: declared in the artifact
   ? json-schema/brevo-objects-object-type-batch-upsert-post-request-body-content-application-json-schema-records-items-schema.json
-  : method: unknown
-    evidence: no authorship recorded
+  : method: derived
+    evidence: declared in the artifact
   json-schema/brevo-order-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-order-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -816,23 +819,23 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-payments-create-payment-request-response-201-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-payments-get-payment-request-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-pipeline-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-process-get-process-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-process-get-processes-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-product-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-product-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -840,47 +843,47 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-products-batch-post-request-body-content-application-json-schema-products-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-redeem-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-reward-create-reward-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-reward-create-voucher-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-reward-get-reward-information-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-reward-get-voucher-for-acontact-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-send-message-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-send-report-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-send-sms-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-send-transac-sms-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-send-transactional-email-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-send-transactional-sms-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-send-whats-app-message-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-send-whats-app-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-sendemailresponse-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -888,23 +891,23 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-senders-create-sender-response-201-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-senders-get-ips-from-sender-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-senders-get-ips-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-senders-get-senders-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-senders-post-request-body-content-application-json-schema-ips-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-senders-sender-id-put-request-body-content-application-json-schema-ips-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-sendmessage-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -924,26 +927,26 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   ? json-schema/brevo-sms-campaigns-campaign-id-export-recipients-post-request-body-content-application-json-schema-recipients-type-schema.json
-  : method: unknown
-    evidence: no authorship recorded
+  : method: derived
+    evidence: declared in the artifact
   json-schema/brevo-sms-campaigns-campaign-id-put-request-body-content-application-json-schema-recipients-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-sms-campaigns-get-sms-campaign-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-sms-campaigns-get-sms-campaigns-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-sms-campaigns-post-request-body-content-application-json-schema-recipients-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-sms-event-report-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-sms-statistics-report-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-smseventreport-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -951,86 +954,86 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-smtp-template-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-smtp-templates-post-request-body-content-application-json-schema-sender-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-smtp-templates-template-id-put-request-body-content-application-json-schema-sender-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-smtptemplate-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-task-reminder-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-task-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-tasks-create-atask-response-201-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-tasks-get-all-tasks-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-template-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-templatelist-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-tier-add-subscription-to-tier-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-tier-group-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-tier-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transaction-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transactional-emails-get-aggregated-smtp-report-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transactional-emails-get-transac-email-content-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transactional-sms-get-sms-events-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transactional-sms-get-transac-aggregated-sms-report-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transactional-sms-get-transac-sms-report-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transactional-whats-app-get-whatsapp-event-report-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transactional-whats-app-send-whatsapp-message-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transactional-whats-app-send-whatsapp-message-response-201-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-transactionalemailcontent-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-update-automated-message-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-update-consent-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-update-smtp-template-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-update-whats-app-campaign-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-updateautomatedmessage-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1053,23 +1056,23 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-user-edit-user-permission-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-user-get-invited-users-list-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-user-get-user-permission-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-user-put-revoke-user-permission-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-user-putresendcancelinvitation-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-wallet-pass-install-url-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-webhook-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1077,35 +1080,35 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/brevo-webhooks-post-request-body-content-application-json-schema-auth-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-webhooks-post-request-body-content-application-json-schema-events-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-webhooks-webhook-id-put-request-body-content-application-json-schema-auth-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-webhooks-webhook-id-put-request-body-content-application-json-schema-events-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-webhooks-webhook-id-put-request-body-content-application-json-schema-headers-items-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-whats-app-campaign-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-whats-app-campaign-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-whats-app-campaigns-get-whats-app-config-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-whats-app-campaigns-get-whats-app-templates-response-200-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-whats-app-template-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/brevo-whatsappcampaign-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1122,6 +1125,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1185,6 +1191,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/brevo-lifecycle.yml:
